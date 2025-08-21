@@ -1,0 +1,9 @@
+<header class="bg-gray-900 text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold tracking-tight cursor-pointer" routerLink="/">📖 Blogger</h1>
+    <nav class="space-x-6 text-sm font-medium">
+      <a routerLink="/" routerLinkActive="text-blue-400" class="hover:text-blue-300 transition">Home</a>
+      <a routerLink="posts" routerLinkActive="text-blue-400" class="hover:text-blue-300 transition">Posts <span class="ml-1 bg-blue-600 px-2 py-0.5 rounded-full text-xs">{{postsCount()}}</span></a>
+    </nav>
+  </div>
+</header>
